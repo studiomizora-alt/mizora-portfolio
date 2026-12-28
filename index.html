@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mizora Studio portfolio</title>
+<meta name="description" content="Websites, videos, packaging and posters by Mizora Studio in Helsinki.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--navy:#152c47;--lime:#c8f560;--paper:#f5f3ec;--soft:#55657a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--navy);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.035em;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}h3{font-size:22px;letter-spacing:-.02em}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:.22em}
+a:focus-visible{outline:3px solid var(--navy);outline-offset:4px;border-radius:4px}
+.w{max-width:1240px;margin:auto;padding-inline:max(20px,4vw)}
+.hand{font:600 26px/1.1 Caveat,cursive}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--lime);color:var(--navy);font-weight:700;text-decoration:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--navy);color:#fff;overflow:clip}
+.top a:focus-visible{outline-color:var(--lime)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding-block:18px}
+nav b{font-size:24px;letter-spacing:-.05em;margin-right:auto}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+[hidden]{display:none!important}.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;padding-block:44px 84px}
+h1{font-size:clamp(38px,5vw,62px)}.hero p{margin:22px 0 28px;font-size:18px;color:#d5dfeb}
+.pile{position:relative;aspect-ratio:1/.86}
+.pile img{position:absolute;width:74%;border-radius:12px;box-shadow:0 18px 44px #04101f8c}
+.pile img:nth-child(1){right:0;top:0;transform:rotate(3deg)}.pile img:nth-child(2){left:0;top:27%;transform:rotate(-4deg)}.pile img:nth-child(3){right:3%;bottom:0;transform:rotate(2deg)}
+.pile svg{position:absolute;left:1%;top:2%;width:20%;overflow:visible}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding-block:20px 52px}}
+</style>
+<header class="top"><div class="w">
+<nav aria-label="Main"><b>mizora</b><a href="#websites">Websites</a><a href="#videos">Videos</a><a href="#print">Packaging and print</a><a href="#social">Social</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div>
+<h1>Websites and design with your personality in them</h1>
+<p>I’m Mahbuba, and I run Mizora Studio in Helsinki. I make websites, posters, packaging and social content for small businesses that don’t want to look like everyone else.</p>
+<a class="btn" href="#websites">See the work</a></div>
+<div class="pile"><img src="img/puff.jpg" alt="Puff Love Co. website concept with a split cookie on a pink circle"><img src="img/crumbs.jpg" alt="Crumbs website concept with a giant cookie on blue"><img src="img/cheese.jpg" alt="Say Cheese website concept with a strawberry cheesecake on pink">
+<svg viewBox="0 0 120 90" fill="none" stroke="#c8f560" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M14 76C22 50 18 34 8 16M42 66C46 44 44 28 38 6M70 66C76 50 84 36 98 24"/></svg></div>
+</div></div></header>
+
+<style>
+section{padding-block:clamp(56px,7vw,96px)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:40px}.head p{max-width:46ch;color:var(--soft)}
+.sites{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:44px 28px}
+.site{grid-column:span 3}.site.s{grid-column:span 2}.site.full{grid-column:1/-1}
+.shot{display:block;border-radius:14px;overflow:hidden;border:1px solid #152c471f;background:#fff}.shot img{transition:transform .5s}
+a.shot:hover img{transform:scale(1.025)}
+.site h3{margin:18px 0 4px}.site p{color:var(--soft)}.site .t{font-size:14px;color:var(--soft);margin-top:8px}
+.go{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+@media(max-width:820px){.site,.site.s{grid-column:1/-1}}
+</style>
+<main id="home">
+<section id="websites"><div class="w">
+<div class="head"><h2>Websites</h2><p>Most of these are concepts I designed on my own initiative, to show what a brand could look like online. The businesses didn’t order or approve them, and their names, logos and product photos belong to them.</p></div>
+<div class="sites" id="brands"></div>
+</div></section>
+
+<section id="studio" style="background:#e6ebdf"><div class="w">
+<div class="head"><h2>Demo sites you can click through</h2><p>Four made-up brands for four kinds of business. Open one and use it like a customer would.</p></div>
+<div class="sites" id="demos"></div>
+</div></section>
+
+<style>
+.aga{background:#1f5b40;color:#fff}.aga .head p{color:#d3e5da}.aga .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center}
+.aga img{border-radius:12px;box-shadow:0 18px 40px #0a261a66}.aga h3{margin-bottom:6px}.aga .in p{color:#d3e5da}.aga .in div>*+h3{margin-top:26px}
+@media(max-width:820px){.aga .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="aga" id="agami"><div class="w"><div class="head"><h2>Stories for Agami</h2><p>Agami supports schools in Bangladesh. This work shows donors what their money pays for.</p></div>
+<style>
+.aga .in{grid-template-columns:minmax(0,1fr)!important}.vids{display:grid;grid-template-columns:repeat(2,minmax(0,250px)) minmax(0,1fr);gap:32px;align-items:center}
+.v{display:block;color:#fff;font-weight:700;text-decoration:none}.v:focus-visible{outline-color:var(--lime)}.v .c{position:relative;border-radius:16px;overflow:hidden;display:block}.v.on .c::after{content:"";position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px;border-radius:50%;background:var(--lime)}.v.on .c::before{content:"";position:absolute;z-index:1;left:50%;top:50%;margin:-15px 0 0 -9px;border:15px solid transparent;border-left:24px solid var(--navy);border-right:0}.v u{display:block;margin-top:12px}
+#vpage{background:#1f5b40;color:#fff}#vpage h1{margin-top:8px;outline:0}#vpage .lead{margin-top:18px;font-size:18px;color:#d3e5da}
+.film{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center;padding-block:56px;border-top:1px solid #ffffff33}.film:first-of-type{margin-top:44px}
+.player{border-radius:18px;overflow:hidden;background:#0d2c1f}.player video{display:block;width:100%;height:auto}.wait{padding:12px 16px;font-weight:600;text-align:center}
+.film h2{margin-bottom:14px}.film h3{margin:26px 0 8px}.film p,.film li{color:#d3e5da}.film ol{margin:0;padding-left:1.3em}.film li{padding-block:4px}#vpage a{color:#fff}#vpage a.btn{color:var(--navy)}#vpage a:focus-visible{outline-color:var(--lime)}
+@media(max-width:820px){.vids{grid-template-columns:1fr 1fr;gap:20px}.vids>div{grid-column:1/-1}.film{grid-template-columns:minmax(0,1fr)}.player{max-width:340px}}
+.grp{margin-top:64px;padding-top:0}#vpage .grp+.lead{margin-top:12px}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 32px;margin:36px 0 64px}.reels h3{margin:16px 0 6px}.reels p{color:#d3e5da}.reels article:nth-child(n+4){}
+.player video{aspect-ratio:9/16;object-fit:cover;background:#0d2c1f}
+@media(max-width:820px){.reels{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}}@media(max-width:480px){.reels{grid-template-columns:minmax(0,1fr)}.reels .player{max-width:340px}}
+</style>
+<div class="vids"><a class="v on" href="#be-the-hand"><span class="c"><img src="img/v-be-the-hand.jpg" alt="" loading="lazy" style="border-radius:0;box-shadow:none"></span><u>Watch Be the hand</u></a><a class="v on" href="#agami-receipts"><span class="c"><img src="img/v-agami-receipts.jpg" alt="" loading="lazy" style="border-radius:0;box-shadow:none"></span><u>Watch Agami has the receipts</u></a>
+<div><h3>Two short, funny videos</h3><p>One has a giant hand and a goat who teaches. The other proves its point with real numbers.</p><p style="margin-top:18px"><a class="btn" href="#videos">See all seven videos</a></p></div></div>
+<div class="in" style="margin-top:64px"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px;align-items:center"><img src="img/agami.jpg" alt="Agami Quarterly web newsletter with a large green title and a cover story" loading="lazy"><div><h3>Agami Quarterly, web newsletter concept</h3><p>A newsletter you read like a small online newspaper instead of downloading a PDF.</p></div></div></div></div></section>
+
+<style>
+.pack{background:#f3c623;color:#1d2a10}.pack .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:center}
+.pack .in p{margin-top:16px}.pack img{border-radius:14px}
+.bro{background:#4c3b37;color:#f3e8d8}.bro .head p{color:#dccdb9}.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.two img{border-radius:8px}
+@media(max-width:820px){.pack .in,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div id="print">
+<section class="pack"><div class="w in"><div><span class="hand">I named it too</span><h2>VitaPak packaging</h2><p>A vitamin drink in three versions: Smart+, Active+ and Balance+. I chose the name and designed all three cartons, so they look like one family but are easy to tell apart on a shelf.</p><p>Made in a team of four.</p></div><img src="img/vitapak.jpg" alt="Three VitaPak cartons in yellow, teal and green" loading="lazy"></div></section>
+<section class="bro"><div class="w"><div class="head"><h2>Coffee brochure</h2><p>A three-panel brochure for Nespresso’s Helsinki store, with capsules, machines, accessories and opening hours. Course assignment, not an official Nespresso piece.</p></div>
+<div class="two"><img src="img/nes1.jpg" alt="Outside of the brochure with a coffee cup, slogan and contact details" loading="lazy"><img src="img/nes2.jpg" alt="Inside of the brochure with capsules, machines and accessories" loading="lazy"></div></div></section>
+</div>
+
+<style>
+.spf{background:#dbe9f7}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.three img{border-radius:10px}
+figure{margin:0}figcaption{margin-top:10px;font-weight:600}
+.post{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center}.post p{margin-top:16px;color:var(--soft)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:620px}.duo img{border-radius:8px;box-shadow:0 12px 30px #152c4730}.duo img:first-child{transform:rotate(-2deg)}.duo img:last-child{transform:rotate(2deg) translateY(16px)}
+@media(max-width:820px){.post{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:repeat(3,72vw);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.three figure{scroll-snap-align:start}}
+</style>
+<div id="social">
+<section class="spf"><div class="w"><div class="head"><h2>Autumn sun care campaign</h2><p>Three Instagram posts that remind people to wear sunscreen after summer. Student concept using La Roche-Posay Anthelios, not an official advertisement.</p></div>
+<div class="three" tabindex="0" role="group" aria-label="Three campaign posts"><figure><img src="img/spf1.jpg" alt="Post: SPF isn’t just for summer" loading="lazy"><figcaption>First, catch their eye</figcaption></figure><figure><img src="img/spf2.jpg" alt="Post: UVA plus UVB with a shield" loading="lazy"><figcaption>Then explain why it matters</figcaption></figure><figure><img src="img/spf3.jpg" alt="Post: Meet Anthelios UVMune 400" loading="lazy"><figcaption>Then show the product</figcaption></figure></div></div></section>
+<section><div class="w post"><div><h2>Event posters</h2><p>Posters for The Forth Educational Consultancy, which helps international students come to Finland. One promotes a live podcast. The other invites followers to a question and answer session.</p><p>They were part of a full marketing plan with a buyer persona, competitor research and a monthly ad budget.</p></div>
+<div class="duo"><img src="img/podcast.jpg" alt="Live Podcast poster with two cartoon hosts" loading="lazy"><img src="img/qna.jpg" alt="Q and A session poster" loading="lazy"></div></div></section>
+</div>
+</main>
+<main id="vpage" hidden><div class="w" style="padding-block:28px 72px">
+<p><a href="#agami" style="display:inline-flex;min-height:44px;align-items:center;font-weight:700">Back to all work</a></p>
+<h1 id="videos" tabindex="-1">Videos that don’t feel like adverts</h1><p class="lead">People stop for a good story, a surprise or a laugh. Here are seven videos, with sound, and the idea behind each one.</p>
+<h2 class="grp">Made for Agami</h2><p class="lead">Agami supports schools in Bangladesh. Both videos show donors what their money pays for.</p>
+<section class="film" id="be-the-hand"><div class="player"><video controls playsinline preload="none" poster="img/v-be-the-hand.jpg" src="video/be-the-hand.mp4" aria-label="Be the hand"></video></div><div><h2>Be the hand</h2><p>How do you explain school costs without boring anyone? You take the school apart and let people see what’s missing.</p><h3>What happens</h3><p>A giant hand takes away the building, then the teacher, so a goat in glasses takes the class. He only knows one subject: grass. Then donors step in and everything comes back.</p><h3>Why it works</h3><p>Rent, salaries, books and uniforms are dry on a list. When they disappear one by one, you feel why each one matters.</p></div></section>
+<section class="film" id="agami-receipts"><div class="player"><video controls playsinline preload="none" poster="img/v-agami-receipts.jpg" src="video/agami-receipts.mp4" aria-label="Agami has the receipts"></video></div><div><h2>Agami has the receipts</h2><p>Can one organisation really change thousands of children’s lives? This one brings proof.</p><h3>What happens</h3><p>A 3D character with the Agami logo for a head answers with real numbers and a stack of newsletter pages, on a street in Bangladesh.</p><h3>Why it works</h3><p>Donors want to know their money does something. The answer is a joke and proof at the same time.</p></div></section>
+<h2 class="grp">Made for Mizora</h2><p class="lead">Reels for my own studio, in five different styles.</p>
+<div class="reels"><article id="crumbs-reel"><div class="player"><video controls playsinline preload="none" poster="img/v-crumbs-reel.jpg" src="video/crumbs-reel.mp4" aria-label="What if a cookie could jump?"></video></div><h3>What if a cookie could jump?</h3><p>A tour of my unofficial Crumbs website, with cookies that jump into the bag.</p></article><article id="bakery-reel"><div class="player"><video controls playsinline preload="none" poster="img/v-bakery-reel.jpg" src="video/bakery-reel.mp4" aria-label="One bakery, twenty hairballs"></video></div><h3>One bakery, twenty hairballs</h3><p>Day two of my 90-day challenge. I try to make a cinnamon bun in 3D for an unofficial Lever &amp; Bloom website, and it goes wrong first.</p></article><article id="meet-the-founder"><div class="player"><video controls playsinline preload="none" poster="img/v-meet-the-founder.jpg" src="video/meet-the-founder.mp4" aria-label="Meet the founder"></video></div><h3>Meet the founder</h3><p>Day one, told with paper cut-outs. How IT and business somehow became Mizora.</p></article><article id="look-at-this"><div class="player"><video controls playsinline preload="none" poster="img/v-look-at-this.jpg" src="video/look-at-this.mp4" aria-label="Look at this"></video></div><h3>Look at this</h3><p>Nine seconds, a few blue gloves and four website demos.</p></article><article id="the-cat"><div class="player"><video controls playsinline preload="none" poster="img/v-the-cat.jpg" src="video/the-cat.mp4" aria-label="The cat"></video></div><h3>The cat</h3><p>A cat, a coffee and a laptop. You know what happens next.</p></article></div>
+<section class="film" style="display:block;padding-bottom:0"><h2>What could yours be about?</h2><p>Your best-selling cake, your busiest morning, or the question every customer asks. Tell me about your business and I’ll look for the funny, warm or surprising part.</p><p style="margin-top:22px"><a class="btn" href="#contact">Tell me about it</a></p></section>
+</div></main>
+
+
+<style>
+#contact{background:var(--navy);color:#fff}#contact .w{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
+#contact p{margin-top:18px;color:#d5dfeb;font-size:18px}#contact ul{list-style:none;margin:0;padding:0}#contact li{border-top:1px solid #ffffff38;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between}#contact li a{font-weight:700;overflow-wrap:anywhere}
+#contact a:focus-visible{outline-color:var(--lime)}
+#contact svg{display:block;width:min(300px,70%);margin-top:6px}
+@media(max-width:820px){#contact .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact"><div class="w"><div><h2>Tell me about your business</h2><svg viewBox="0 0 300 16" fill="none" stroke="#c8f560" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M4 10C60 2 110 14 160 7S250 4 296 9"/></svg><p>Send me your business name, a link if you have one, and what you’d like to be better. I’ll reply with ideas for where to start.</p></div>
+<ul><li>Email <a href="mailto:studio.mizora@gmail.com">studio.mizora@gmail.com</a></li><li>Instagram <a href="https://www.instagram.com/mizorastudio">@mizorastudio</a></li><li>Website <a href="https://mizora-studio.netlify.app">mizora-studio.netlify.app</a></li></ul></div></section>
+<script>
+{
+const U='Unofficial concept';
+const brands=[
+['crumbs','Crumbs','Cookie bakery, Erbil','The logo fills the screen and a 3D cookie sits in front of it. Pick a flavour, fill a box and see the price change.','https://mizora-crumbs-concept.netlify.app',U],
+['cheese','SAY Cheese.Cakes','Dessert shop, Chennai','A menu you scroll like a dessert trolley. Each cake gets its own colour, and you can pour the glaze.','https://mizora-saycheese-concept.netlify.app/menu',U],
+['puff','Puff Love Co.','Cookie bike, Duluth','Bold, pink and playful. Visitors can pack a box of six and write a booking message for the bike in three taps.','https://mizora-puff-love-concept.netlify.app',U],
+['evergreen','Evergreen Treats Co.','Cookie maker, Washington','A fresher look for a shop that already had a website, with the cookies stacked up front and a box builder.','https://mizora-evergreen-concept.netlify.app',U],
+['chayen','Chayen Coffee','Thai-inspired café, Tukwila','Warm and calm, with separate pages for the menu and catering. The photos are illustrative.','https://mizora-chayen-concept.netlify.app',U,1],
+['roosters','Two Roosters','Vietnamese coffee, Portland','Red, cream and one simple drawing of coffee dripping slowly through a phin.','https://mahbuba-cafe-concepts.netlify.app/two-roosters/',U,1],
+['pouta','Pouta','Cleaning service, Helsinki area','My own project, in Finnish and English. A price calculator shows the cost before you book.','https://pouta-siivous.netlify.app','Own project, opening soon',1],
+['spark','EarthSpark 2027','Innovation challenge, Bangladesh','A landing page redesign for an environmental competition, built around one glowing branch.','','Redesign concept',2]];
+const demos=[
+['aava','Aava Coffee House','Café','A quiet, cosy site with a menu you can switch between coffee, tea and bakery.','https://mizora-studio.netlify.app/demos/aava','Made-up brand'],
+['lune','Lune','Skincare shop','A small online shop with filters and a working demo bag.','https://mizora-studio.netlify.app/demos/lune','Made-up brand'],
+['forma','Forma Studio','Architecture studio','Large pictures, few words and project pages.','https://mizora-studio.netlify.app/demos/forma','Made-up brand'],
+['serein','Serein Beauty','Beauty salon','It asks what you want done today, then takes you through booking.','https://mizora-studio.netlify.app/demos/salon','Made-up brand']];
+const card=([i,n,k,d,u,t,s])=>{const im=`<img src="img/${i}.jpg" alt="${n} website homepage" loading="lazy">`;
+return `<article class="site ${s==1?'s':s==2?'full':''}">${u?`<a class="shot" href="${u}" tabindex="-1" aria-hidden="true">${im}</a>`:`<div class="shot">${im}</div>`}<h3>${n}</h3><p>${d}</p><p class="t">${k}. ${t}.</p>${u?`<a class="go" href="${u}" aria-label="Open the ${n} website">Open the website</a>`:''}</article>`};
+document.getElementById('brands').innerHTML=brands.map(card).join('');
+document.getElementById('demos').innerHTML=demos.map(card).join('');
+const V=['videos','be-the-hand','agami-receipts','crumbs-reel','bakery-reel','meet-the-founder','look-at-this','the-cat'],$=i=>document.getElementById(i);
+const vids=[...document.querySelectorAll('video')];
+vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause())));
+const go=()=>{vids.forEach(v=>v.paused||v.pause());const h=location.hash.slice(1),on=V.includes(h);$('vpage').hidden=!on;$('home').hidden=on;document.querySelector('.hero').hidden=on;const e=h&&$(h);e?e.scrollIntoView({behavior:'instant'}):scrollTo(0,0);if(h=='videos')scrollTo(0,0)};
+addEventListener('hashchange',go);go();
+}
+</script>
+</body>
+</html>
